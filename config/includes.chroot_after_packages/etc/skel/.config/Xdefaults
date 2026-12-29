@@ -1,4 +1,4 @@
-Xft.dpi: 144
+Xft.dpi: 96
 Xft.antialias:          true
 Xft.rgba:               rgb
 Xft.hinting:            true
@@ -13,7 +13,7 @@ URxvt*geometry:         80x25
 URxvt*background:       #000000
 URxvt*foreground:       gray
 URxvt*skipScroll:       true
-URxvt*font:             -*-terminus-medium-r-*-*-28-*-*-*-*-*-iso10646-*
+URxvt*font:             -*-terminus-medium-r-*-*-20-*-*-*-*-*-iso10646-*
 URxvt*scrollBar:        false
 URxvt*internalBorder:   0
 URxvt*transparent:      false

@@ -1,6 +1,6 @@
 rootCommand:                            fbsetroot -solid black
-*font:                                  -*-terminus-medium-r-*-*-20-*-*-*-*-*-iso10646-*
-menu*font:                              -*-terminus-medium-r-*-*-28-*-*-*-*-*-iso10646-*
+*font:                                  -*-terminus-medium-r-*-*-16-*-*-*-*-*-iso10646-*
+menu*font:                              -*-terminus-medium-r-*-*-18-*-*-*-*-*-iso10646-*
 *justify:                               left
 
 *color:                                 black
