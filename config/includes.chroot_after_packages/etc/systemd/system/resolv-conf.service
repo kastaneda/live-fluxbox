@@ -1,0 +1,12 @@
+[Unit]
+Description=Ensure /etc/resolv.conf points to systemd-resolved stub
+After=systemd-resolved.service
+Wants=systemd-resolved.service
+ConditionPathExists=/run/systemd/resolve
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'rm -f /etc/resolv.conf && ln -sf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf'
+
+[Install]
+WantedBy=multi-user.target

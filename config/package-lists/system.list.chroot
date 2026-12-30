@@ -1,5 +1,5 @@
 firmware-linux-free
 firmware-iwlwifi
+iproute2
 iwd
-ifupdown
-isc-dhcp-client
+systemd-resolved

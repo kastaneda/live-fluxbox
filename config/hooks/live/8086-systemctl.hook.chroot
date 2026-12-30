@@ -1,0 +1,5 @@
+#!/bin/sh
+systemctl enable systemd-networkd
+systemctl enable systemd-resolved
+systemctl enable iwd
+systemctl enable resolv-conf

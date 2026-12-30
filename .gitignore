@@ -33,3 +33,4 @@ source*.packages
 source*.zsync
 
 live-image-amd64.*
+bootx64.efi

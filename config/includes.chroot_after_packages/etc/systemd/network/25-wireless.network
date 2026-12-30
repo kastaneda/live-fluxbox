@@ -1,0 +1,9 @@
+[Match]
+Name=wl*
+
+[Link]
+RequiredForOnline=no
+
+[Network]
+DHCP=yes
+IgnoreCarrierLoss=3s
