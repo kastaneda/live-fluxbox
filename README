@@ -23,7 +23,7 @@ grub-mkimage -o bootx64.efi -p /efi/boot -O x86_64-efi \
 menuentry "Fluxbox" {
     set isofile="/EFI/BOOT/live-image-amd64.hybrid.iso"
     loopback loop $isofile
-    linux (loop)/live/vmlinuz boot=live components live-config.locales=uk_UA.UTF-8 live-config.timezone=Europe/Kyiv findiso=$isofile hidpi
+    linux (loop)/live/vmlinuz boot=live components live-config.locales=uk_UA.UTF-8 live-config.timezone=Europe/Kyiv findiso=$isofile toram hidpi
     initrd (loop)/live/initrd.img
 }
 ```
